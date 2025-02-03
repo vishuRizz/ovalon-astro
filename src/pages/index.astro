@@ -8,6 +8,7 @@ import Supported from "../components/Supported";
 import FAQ from "../components/FAQ";
 import Footer from "../components/Footer";
 import NavBar from "../components/NavBar";
+import Problems from "../components/Problems";
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
@@ -17,8 +18,11 @@ import NavBar from "../components/NavBar";
   <Hero client:load />
   <Supported client:load />
   <Timeline client:load />
+  <Problems client:load />
   <Security client:load />
+
   <FAQ client:load />
+
   <IDEs client:load />
   <Footer client:load />
 </Layout>
