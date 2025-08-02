@@ -16,7 +16,7 @@ export default function Hero() {
         icon: <ArrowBigRight className="mr-2 h-4 w-4" />,
       }}
       mockupImage={{
-        alt: "AI Platform Dashboard",
+        alt: "sudo-itDashboard",
         width: 1248,
         height: 765,
         src: "https://ovalon.org/wp-content/uploads/2024/12/horizon-in-action-2048x1205.png",

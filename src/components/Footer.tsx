@@ -18,7 +18,7 @@ export default function Footer() {
 
       <div className="justify-center items-center flex flex-col w-full h-full z-10 pointer-events-none space-y-4 md:space-y-12">
         <h2 className="text-5xl sm:text-6xl md:text-8xl tracking-tight text-center font-bold">
-          Ovalon
+          sudo-it
         </h2>
         <p className="text-2xl md:text-4xl font-light">
           your work just got 10x easier
@@ -31,7 +31,7 @@ export default function Footer() {
       <div className="absolute bottom-0 w-full">
         <div className="container mx-auto flex justify-between items-center p-8 text-black">
           <p className="text-sm md:text-base">
-            © 2025 Ovalon. All rights reserved.
+            © 2025 sudo-it. All rights reserved.
           </p>
           <p className="text-sm md:text-base">
             Made with ♥ by{" "}

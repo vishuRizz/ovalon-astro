@@ -1,0 +1,33 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout>
+  <main
+    class="min-h-screen w-full flex flex-col items-center justify-center bg-black text-white p-4"
+  >
+    <div class="text-center max-w-2xl mx-auto">
+      <h1
+        class="text-4xl md:text-6xl font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-600"
+      >
+        Coming Soon
+      </h1>
+      <p class="text-lg md:text-xl text-gray-400 mb-8">
+        Our purchase page is currently in development. We're crafting a smooth
+        and secure payment experience for you.
+      </p>
+      <a
+        href="/"
+        class="inline-flex items-center justify-center px-6 py-3 text-base font-medium text-white bg-gradient-to-r from-blue-500 to-purple-600 rounded-lg hover:opacity-90 transition-opacity"
+      >
+        Return Home
+      </a>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  main {
+    background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
+  }
+</style>
